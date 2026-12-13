@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At level four the matrix has fifteen rows and the path has fourteen edge positions.",
+      "clause": "level-and-size",
+      "conclusion": "The cardinality and both universal exclusions are inside the same implication at the size fixed by the level.",
+      "definitions": "The level is a natural number, and the size used by both degree and matrix is two to that level minus one.",
+      "dependencies": "The two size calculations occur explicitly in the definitions of degree and zero multiplicity in the frozen target.",
+      "hypotheses": "An integer at least four has a unique natural representation, so the source and Lean level domains coincide under the bound.",
+      "nonvacuity": "The bound admits level four and every larger natural number, so the quantified family is inhabited.",
+      "quantifiers": "The theorem ranges over every level at least four, with an implication making the bound explicit.",
+      "scope_and_credit": "Marcel Blattner fixes the levels in Conjecture Five dot Three, and the fixed Trureturing result uses the same bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Paper edge one is Lean edge zero, and the last path edge is still within the finite domain.",
+      "clause": "ordered-signs",
+      "conclusion": "The encoding is a coordinatewise bijection to the signed words in the source and preserves the order used in the count.",
+      "definitions": "A Boolean value is decoded as positive one when true and negative one when false at its own position.",
+      "dependencies": "The degree and matrix definitions use only edge positions below the length, so the totalizing default sign is unused.",
+      "hypotheses": "The edge count is exactly the path size minus one because the level bound makes the natural subtractions exact.",
+      "nonvacuity": "The constant true and constant false functions are both legitimate words because there are at least fourteen edges.",
+      "quantifiers": "At each admissible level all functions on the finite ordered edge positions are included.",
+      "scope_and_credit": "Conjecture Five dot Three explicitly ranges over signed sequences, and Section Five gives the meaning of each edge sign.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At two vertices the index in Lean is zero, corresponding to the first paper edge, and the last step uses the final paper edge.",
+      "clause": "matching-polynomial",
+      "conclusion": "The degree in the conclusion is the ordinary degree of the same polynomial, represented by natural degree in Lean.",
+      "definitions": "Both base polynomials are one and each step adds the last edge weight times the indeterminate times the two-vertex deletion.",
+      "dependencies": "The polynomial constructors for the integer constant and indeterminate implement the recurrence stated on page eleven.",
+      "hypotheses": "The coefficients are integers, and the initial segment starts at offset zero for the full word.",
+      "nonvacuity": "The initial constant coefficient is one and the added term contains the indeterminate, so the polynomial is nonzero.",
+      "quantifiers": "The recurrence applies separately to every ordered sign word and runs from two vertices through the full path.",
+      "scope_and_credit": "Blattner uses the signed path recurrence at the start of Section Five and credits the earlier recurrence to his cited lemma.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both off-diagonal accesses use valid edge indices, including the one adjacent to the last row and column.",
+      "clause": "matrix-and-zero-root",
+      "conclusion": "The algebraic multiplicity of zero is the root multiplicity of zero in the characteristic polynomial over the complex numbers.",
+      "definitions": "The matrix has zero diagonal, the decoded complex entries immediately above it, and their negatives immediately below it.",
+      "dependencies": "The finite matrix definition and Mathlib characteristic polynomial and root multiplicity give the specified algebraic meaning.",
+      "hypotheses": "The full size is fixed by the level, and squaring the two allowed complex entries gives the two allowed signs.",
+      "nonvacuity": "The characteristic polynomial is monic, and allowed entry words exist at every admissible level.",
+      "quantifiers": "Every word of allowed complex upper entries is represented by exactly one Boolean word at the given level.",
+      "scope_and_credit": "Blattner sets out this matrix family and the eigenvalue multiplicity relation in Section Five of the first arXiv version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first allowed level the expression is twenty-four, which agrees with Table One for dimension fifteen.",
+      "clause": "quadratic-count",
+      "conclusion": "The equality sets the count to three times two raised to the level minus one, establishing the exact value in both directions.",
+      "definitions": "An element of the counted subtype is a complete sign word whose integer matching polynomial has degree exactly two.",
+      "dependencies": "The cardinality uses the finite Boolean word type and the frozen degree predicate, with no auxiliary restriction to fold classes.",
+      "hypotheses": "The count is under the shared lower bound of four and uses the fixed path size at that level.",
+      "nonvacuity": "The ambient sign-word type is finite and the exact count is a positive integer at every admissible level.",
+      "quantifiers": "At every admissible level the finite cardinality counts all ordered words satisfying the degree predicate.",
+      "scope_and_credit": "The exact count is the first assertion of Blattner’s Conjecture Five dot Three and is proved in the fixed Trureturing result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The exclusion starts with dimension fifteen and covers every larger dimension of the specified dyadic form.",
+      "clause": "cubic-exclusion",
+      "conclusion": "The proposition excludes equality to degree three. The universal inequality expresses that no such sequence exists.",
+      "definitions": "Degree is taken from the same integer matching polynomial that is used for the quadratic count.",
+      "dependencies": "The exclusion is an explicit conjunct and uses the frozen recurrence and degree definitions directly.",
+      "hypotheses": "The lower bound and the signed-edge domain are the only restrictions on the words in scope.",
+      "nonvacuity": "The word type is inhabited at every level in scope, so the universal assertion tests a nonempty domain.",
+      "quantifiers": "All ordered words at every admissible level are quantified universally in the exclusion.",
+      "scope_and_credit": "It is the second assertion of Blattner’s Conjecture Five dot Three. Remark Five dot Four gives partial supporting evidence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The forbidden multiplicity at size fifteen is nine, the case that Blattner attributes to Corless.",
+      "clause": "zero-multiplicity-exclusion",
+      "conclusion": "Every such matrix has zero multiplicity different from the matrix size minus six, as the source states.",
+      "definitions": "The multiplicity is the algebraic root multiplicity of zero for the characteristic polynomial of that matrix.",
+      "dependencies": "Page eleven gives matrix size minus twice matching-polynomial degree as the multiplicity. The target records the consequence explicitly.",
+      "hypotheses": "The minimum matrix size is fifteen, so subtracting six in the natural-number conclusion agrees with the source subtraction.",
+      "nonvacuity": "The admissible matrix family is inhabited and the forbidden multiplicity is a genuine nonnegative integer at each level.",
+      "quantifiers": "The universal quantifier includes every complex matrix entry word via the coordinatewise bijection.",
+      "scope_and_credit": "Blattner states the consequence for all admissible levels. Corless receives credit for the size fifteen observation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "62ebef677819f6e29854dd02bdc0fb18b8801c301f8bc0b0b7006cad732be571",
+  "repository": "lean4human/L4H-20261213-200642-C3FB-BlattnerQuadraticCubicMatchingPolynomials",
+  "reviewer_operation": "site-review-SETL0fIqs3p01AAzEbEnxbYt086QAnWaLeIuIy6NaoA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page eleven supplies the definitions and the algebraic multiplicity formula. Page thirteen states all three assertions in Conjecture Five dot Three, and the first sentence of Question Two on page fourteen requests its proof. The remaining sentence asks for the broader degree spectrum. Table One and Remark Five dot Four give finite and partial evidence within the first version. The fixed later Lean declaration proves the three assertions for the whole family.",
+  "source_digest": "8fec380428003618084dbd6cc71d86939029fe0996b01d32f61789ba2eecf118",
+  "target_id": "proposition"
+}
