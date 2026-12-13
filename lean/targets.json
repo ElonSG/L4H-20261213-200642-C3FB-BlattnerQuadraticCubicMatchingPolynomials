@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "60a97c2baa67597ba9596651f30864bc9a87d88a7e76d48c58d6ae297375a5ad",
-      "source": {
-        "revision": "5f79e64f89dcea1e3caca3458b293f5099b0980a",
-        "path": "README.md",
-        "sha256": "8fec380428003618084dbd6cc71d86939029fe0996b01d32f61789ba2eecf118",
-        "authors": [
-          "Marcel Blattner"
-        ],
-        "locator": "First arXiv version, page 13, Conjecture Five dot Three. The recurrence and matrix appear on page 11, and Question 2 on page 14 restates the conjecture.",
-        "prior_credit": "Marcel Blattner posed the conjecture, gave the partial argument in Remark Five dot Four, and credited Robert M. Corless for the absence of zero multiplicity nine in dimension fifteen. Trureturing supplies a Lean proof of the full conjecture."
-      },
       "reading": {
         "en": {
           "statement": "Prove that exactly $3\\cdot 2^{K-1}$ ordered sign sequences $s$ have $\\deg D_s=2$, and that no ordered sign sequence has $\\deg D_s=3$. Consequently, zero never has algebraic multiplicity $m-6$ for any matrix $T_m(u)$ in this family.",
@@ -35,7 +23,43 @@
           "title": "布拉特纳关于二次和三次匹配多项式的猜想",
           "value": "形式化对产生二次匹配多项式的有序符号序列作精确计数，并验证猜想所涉每个维数中均缺少指定的零特征值重数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Level four is included, the corresponding dimension is fifteen, and the recurrence includes matching polynomials for zero and one vertex as base cases.",
+        "correspondence": {
+          "conclusion": "The target requires the exact quadratic count, excludes cubic degree for each word, and excludes the indicated algebraic multiplicity for every corresponding matrix.",
+          "correspondence": "Zero-based indexing gives the same recurrence as the paper. A coordinatewise Boolean encoding covers both the sign words and the complex matrix family.",
+          "definitions": "Section Five on page eleven specifies the ordered signed path, its integer matching polynomial, and the skew-symmetric tridiagonal matrix and its algebraic zero multiplicity.",
+          "hypotheses": "The integer level starts at four and fixes the number of vertices. Edge signs and corresponding complex entries each range freely over their two allowed values.",
+          "reviewer": "site-review-SETL0fIqs3p01AAzEbEnxbYt086QAnWaLeIuIy6NaoA",
+          "scope": "The frozen statement covers the full special conjecture. The following sentence of Question Two independently asks for all possible degrees at arbitrary size.",
+          "source_statement": "The original question is Conjecture Five dot Three on page thirteen of Marcel Blattner’s first arXiv version, expressly asked again in the first sentence of Question Two on page fourteen."
+        },
+        "dependencies": "The frozen statement imports Mathlib and defines its sign data, continuant, and matrix. The later Trureturing proof is recorded by a separate fixed citation.",
+        "domains": "The level is a natural number, the sign data are finite ordered Boolean words, the matching polynomial is over the integers, and the characteristic polynomial is over the complex numbers.",
+        "evidence": {
+          "audit_sha256": "4f8c4894fed54aaf23891d1aab8d4b8ccac8260f116a1579bd814c5fd00d84ca",
+          "owner_pull_request": 1,
+          "proposal_sha256": "62ebef677819f6e29854dd02bdc0fb18b8801c301f8bc0b0b7006cad732be571"
+        },
+        "nonvacuity": "Every allowed level admits sign words and matrices. Each matching polynomial has constant coefficient one, so natural degree represents its ordinary polynomial degree.",
+        "preparer": "site-publication-5f79e64f89dcea1e3caca3458b293f5099b0980a",
+        "reviewer": "site-review-SETL0fIqs3p01AAzEbEnxbYt086QAnWaLeIuIy6NaoA",
+        "source_sha256": "8fec380428003618084dbd6cc71d86939029fe0996b01d32f61789ba2eecf118",
+        "target_digest": "60a97c2baa67597ba9596651f30864bc9a87d88a7e76d48c58d6ae297375a5ad"
+      },
+      "source": {
+        "authors": [
+          "Marcel Blattner"
+        ],
+        "locator": "First arXiv version, page 13, Conjecture Five dot Three. The recurrence and matrix appear on page 11, and Question 2 on page 14 restates the conjecture.",
+        "path": "README.md",
+        "prior_credit": "Marcel Blattner posed the conjecture, gave the partial argument in Remark Five dot Four, and credited Robert M. Corless for the absence of zero multiplicity nine in dimension fifteen. Trureturing supplies a Lean proof of the full conjecture.",
+        "revision": "5f79e64f89dcea1e3caca3458b293f5099b0980a",
+        "sha256": "8fec380428003618084dbd6cc71d86939029fe0996b01d32f61789ba2eecf118"
+      },
+      "state": "ready",
+      "target_digest": "60a97c2baa67597ba9596651f30864bc9a87d88a7e76d48c58d6ae297375a5ad"
     }
   }
 }
