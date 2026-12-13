@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-200642-C3FB-BlattnerQuadraticCubicMatchingPolynomials",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "60a97c2baa67597ba9596651f30864bc9a87d88a7e76d48c58d6ae297375a5ad",
+      "source": {
+        "revision": "5f79e64f89dcea1e3caca3458b293f5099b0980a",
+        "path": "README.md",
+        "sha256": "8fec380428003618084dbd6cc71d86939029fe0996b01d32f61789ba2eecf118",
+        "authors": [
+          "Marcel Blattner"
+        ],
+        "locator": "First arXiv version, page 13, Conjecture Five dot Three. The recurrence and matrix appear on page 11, and Question 2 on page 14 restates the conjecture.",
+        "prior_credit": "Marcel Blattner posed the conjecture, gave the partial argument in Remark Five dot Four, and credited Robert M. Corless for the absence of zero multiplicity nine in dimension fifteen. Trureturing supplies a Lean proof of the full conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that exactly $3\\cdot 2^{K-1}$ ordered sign sequences $s$ have $\\deg D_s=2$, and that no ordered sign sequence has $\\deg D_s=3$. Consequently, zero never has algebraic multiplicity $m-6$ for any matrix $T_m(u)$ in this family.",
+          "title": "Blattner’s Conjecture on Quadratic and Cubic Matching Polynomials",
+          "value": "The formalization counts the ordered sign sequences that yield quadratic matching polynomials and certifies the missing zero multiplicity for every dimension in the conjecture."
+        },
+        "zh": {
+          "statement": "证明有且仅有 $3\\cdot 2^{K-1}$ 个有序符号序列 $s$ 满足 $\\deg D_s=2$，且没有序列满足 $\\deg D_s=3$。因此，这族矩阵 $T_m(u)$ 的零特征值的代数重数不会等于 $m-6$。",
+          "title": "布拉特纳关于二次和三次匹配多项式的猜想",
+          "value": "形式化对产生二次匹配多项式的有序符号序列作精确计数，并验证猜想所涉每个维数中均缺少指定的零特征值重数。"
+        }
+      }
+    }
+  }
 }
